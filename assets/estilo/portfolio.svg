@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="40" role="img" aria-label="Portfólio">
+  <style>
+    rect {fill:#ede4fc}
+    text {font:500 14px system-ui,sans-serif; fill:#562296}
+    path {stroke:#8547c6}
+    @media(prefers-color-scheme:dark){rect{fill:#302046}text{fill:#f1e6ff}path{stroke:#c9a5ff}}
+    @media(max-width:118px){path{display:none}text{transform:translateX(12px);font-size:13px}}
+    @media(max-width:82px){text{font-size:12px}}
+  </style>
+  <rect x="0" y="0" width="100%" height="40" rx="20"/>
+  <svg x="50%" width="50%" height="40"><path d="M4 14 14 4M5 4h9v9" fill="none" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" transform="translate(27 11)"/></svg>
+  <svg x="0" width="100%" height="40"><text x="50%" dx="-12" y="25" text-anchor="middle">Portfólio</text></svg>
+</svg>
